@@ -233,3 +233,26 @@ footer .about{color:var(--mute);margin-top:16px;max-width:36ch}
 @media(max-width:760px){.race{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;grid-auto-rows:220px}.race .r1{grid-row:span 2}}
 @media(min-width:900px){.hero>img{left:32%;width:68%}.hero::before{background:linear-gradient(90deg,var(--bg) 0%,var(--bg) 32%,rgba(13,13,13,.8) 50%,rgba(13,13,13,.1) 75%,rgba(13,13,13,.3) 100%),linear-gradient(0deg,var(--bg) 0%,transparent 35%)}}
 .hero .wrap{width:100%}
+/* v6: navigation hierarchy */
+.dd{position:relative}
+.dd>a{display:inline-flex;align-items:center;gap:4px}
+.ddm{position:absolute;top:100%;left:-18px;min-width:250px;padding:10px;margin-top:14px;background:rgba(20,20,20,.98);border:1px solid var(--line);border-radius:16px;box-shadow:0 20px 50px rgba(0,0,0,.5);display:grid;opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .2s,transform .2s,visibility .2s}
+.ddm::before{content:"";position:absolute;left:0;right:0;top:-16px;height:16px}
+.dd:hover .ddm,.dd:focus-within .ddm{opacity:1;visibility:visible;transform:none}
+.ddm a{padding:10px 12px;border-radius:10px;color:#e6e6e6;text-decoration:none;font-size:14px}
+.ddm a:hover,.ddm a[aria-current]{background:rgba(255,90,31,.1);color:var(--acc)}
+.ddm a.all{font-weight:600;border-bottom:1px solid var(--line);border-radius:10px 10px 0 0;margin-bottom:4px}
+.msub{display:grid;padding:4px 0 8px 16px;border-bottom:1px solid var(--line)}
+.msub a{font:500 15px var(--f)!important;padding:9px 0!important;border:0!important;color:#bdbdbd}
+.msub a[aria-current]{color:var(--acc)}
+.bc{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;font-size:13px;color:var(--mute);margin-bottom:18px}
+.bc a{color:var(--mute);text-decoration:none}.bc a:hover{color:var(--acc)}
+.bc b{color:var(--acc);font-weight:500}
+.more{display:inline-flex;gap:6px;margin-top:20px;color:var(--acc);font-weight:600;font-size:14px;text-decoration:none}
+.more:hover{text-decoration:underline}
+a.gc.lk{text-decoration:none;color:inherit;display:block}
+a.gc.lk:hover{border-color:rgba(255,90,31,.5)}
+.ovimg{margin:26px 0 0}
+.ovimg img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:24px;border:1px solid rgba(255,90,31,.3);box-shadow:0 0 40px rgba(255,90,31,.12)}
+.ovimg.big{margin:0}.ovimg.big img{aspect-ratio:4/3}
+section[id]{scroll-margin-top:90px}
