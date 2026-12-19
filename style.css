@@ -256,3 +256,4 @@ a.gc.lk:hover{border-color:rgba(255,90,31,.5)}
 .ovimg img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:24px;border:1px solid rgba(255,90,31,.3);box-shadow:0 0 40px rgba(255,90,31,.12)}
 .ovimg.big{margin:0}.ovimg.big img{aspect-ratio:4/3}
 section[id]{scroll-margin-top:90px}
+.tb .more{margin-top:auto;padding-top:20px}
